@@ -1,1 +1,0 @@
-# App Layouts - High Level Design
