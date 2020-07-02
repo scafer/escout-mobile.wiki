@@ -1,4 +1,4 @@
-# App Architecture - High Level Design
+# Architecture - High Level Design
 
 **By:** Sandro Ferreira - July. 2, 2020
 
