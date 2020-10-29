@@ -1,7 +1,7 @@
 # eScout - Client
 
 <a href="#">
-    <img src="resources\images\escout-logo_icon-BLUE.svg" align="right" width="10%" height="10%"/>
+    <img src="resources/images/escout-logo_icon-BLUE.svg" align="right" width="10%" height="10%"/>
 </a>
 
 **By:** Sandro Ferreira - May. 5, 2020
