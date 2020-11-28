@@ -1,4 +1,4 @@
-# eScout - Client
+# eScout - Mobile
 
 <a href="#">
     <img src="resources/images/escout-logo_icon-BLUE.svg" align="right" width="10%" height="10%"/>
@@ -10,4 +10,4 @@
 
 ## Summary
 
-**eScout - Client** is a cross-platform application, developed with Xamarin-Forms framework, design to register events during a football gamematch.
+**eScout - Mobile** is a cross-platform application, developed with Xamarin-Forms framework, design to register events during a football gamematch.
